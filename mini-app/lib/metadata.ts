@@ -1,3 +1,3 @@
-export const title = "Mini App Factory App";
-export const description = "This app was created by the Mini App Factory!";
+export const title = "Liquidity Pool Monitor";
+export const description = "Liquidity Pool Monitor is a Mini App that tracks liquidity pools on decentralized exchanges in real time. Monitor pool size, token composition, fees earned, and impermanent loss. Receive instant notifications for significant changes to make timely and informed decisions. Key Features: • Real-time tracking of liquidity pool metrics • Monitor pool size, composition, and earned fees • Alerts for significant changes or impermanent loss risks • Historical performance charts and trend analysis • Simple dashboard for managing multiple pools Use Case: Ideal for DeFi users and liquidity providers who want to maximize returns and manage risks effectively across multiple pools.";
 export const url = process.env.NEXT_PUBLIC_URL;
